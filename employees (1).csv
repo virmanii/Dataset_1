@@ -1,0 +1,151 @@
+employee_id,skills,skill_levels,seniority,hourly_rate,month_1_hours,month_2_hours,month_3_hours
+E1,Cyber|Cloud|Backend|SQL|DataEng|Python,"{'Cyber': 3, 'Cloud': 3, 'Backend': 3, 'SQL': 1, 'DataEng': 3, 'Python': 2}",Mid,71,82,81,85
+E2,Python|Backend|Cloud|DataEng|DevOps|Cyber,"{'Python': 2, 'Backend': 1, 'Cloud': 2, 'DataEng': 2, 'DevOps': 1, 'Cyber': 1}",Junior,56,107,101,97
+E3,SQL|Analytics|DevOps|Python|ML,"{'SQL': 2, 'Analytics': 2, 'DevOps': 1, 'Python': 2, 'ML': 1}",Junior,70,104,85,115
+E4,DataEng|Cloud|SQL|Python|Analytics|Frontend,"{'DataEng': 2, 'Cloud': 1, 'SQL': 1, 'Python': 1, 'Analytics': 2, 'Frontend': 2}",Junior,60,109,120,103
+E5,Cyber|SQL|ML|Analytics,"{'Cyber': 1, 'SQL': 1, 'ML': 2, 'Analytics': 2}",Junior,51,97,120,115
+E6,Cloud|Python|DataEng|Analytics,"{'Cloud': 2, 'Python': 1, 'DataEng': 1, 'Analytics': 2}",Junior,50,93,111,105
+E7,ML|Cyber|Analytics|SQL|DataEng,"{'ML': 3, 'Cyber': 3, 'Analytics': 3, 'SQL': 3, 'DataEng': 2}",Senior,151,88,112,111
+E8,ML|Analytics|DevOps|Cyber,"{'ML': 1, 'Analytics': 2, 'DevOps': 2, 'Cyber': 2}",Junior,41,113,96,115
+E9,SQL|Backend|Cyber|DevOps|DataEng|ML,"{'SQL': 2, 'Backend': 3, 'Cyber': 3, 'DevOps': 2, 'DataEng': 3, 'ML': 2}",Senior,110,96,112,91
+E10,Cyber|Backend|Cloud|SQL|ML|DevOps,"{'Cyber': 3, 'Backend': 3, 'Cloud': 1, 'SQL': 3, 'ML': 2, 'DevOps': 2}",Mid,76,81,87,103
+E11,Cloud|Python|Analytics|Cyber|Backend,"{'Cloud': 2, 'Python': 3, 'Analytics': 2, 'Cyber': 2, 'Backend': 2}",Senior,163,110,115,90
+E12,DevOps|Cloud|Backend|DataEng|ML|Frontend,"{'DevOps': 2, 'Cloud': 2, 'Backend': 2, 'DataEng': 1, 'ML': 1, 'Frontend': 1}",Junior,67,84,101,81
+E13,Cloud|Python|SQL|DataEng|DevOps|Backend,"{'Cloud': 1, 'Python': 1, 'SQL': 1, 'DataEng': 2, 'DevOps': 1, 'Backend': 3}",Mid,84,95,97,111
+E14,Analytics|Frontend|Cloud|DevOps|Backend|DataEng,"{'Analytics': 1, 'Frontend': 1, 'Cloud': 1, 'DevOps': 2, 'Backend': 2, 'DataEng': 2}",Junior,44,106,109,83
+E15,DevOps|DataEng|SQL|Frontend,"{'DevOps': 1, 'DataEng': 1, 'SQL': 3, 'Frontend': 2}",Mid,76,88,107,91
+E16,Frontend|Backend|SQL|Python,"{'Frontend': 1, 'Backend': 1, 'SQL': 1, 'Python': 1}",Junior,47,106,111,110
+E17,ML|DevOps|Python|Cloud,"{'ML': 2, 'DevOps': 2, 'Python': 2, 'Cloud': 2}",Junior,52,115,111,89
+E18,Analytics|Backend|Python|DataEng,"{'Analytics': 2, 'Backend': 1, 'Python': 1, 'DataEng': 2}",Junior,46,112,113,90
+E19,ML|SQL|Backend|DataEng,"{'ML': 1, 'SQL': 2, 'Backend': 1, 'DataEng': 1}",Junior,56,117,118,82
+E20,Analytics|Backend|DataEng|ML|SQL|DevOps,"{'Analytics': 1, 'Backend': 2, 'DataEng': 2, 'ML': 1, 'SQL': 3, 'DevOps': 3}",Mid,96,99,109,100
+E21,Python|Frontend|SQL|Analytics,"{'Python': 2, 'Frontend': 3, 'SQL': 2, 'Analytics': 3}",Senior,169,84,95,103
+E22,Cyber|Backend|Python|DataEng|Analytics|ML,"{'Cyber': 1, 'Backend': 1, 'Python': 2, 'DataEng': 1, 'Analytics': 1, 'ML': 1}",Junior,54,97,98,118
+E23,Cyber|Backend|Frontend|ML,"{'Cyber': 1, 'Backend': 1, 'Frontend': 2, 'ML': 2}",Junior,50,82,80,101
+E24,ML|Frontend|DevOps|Cyber|Python,"{'ML': 1, 'Frontend': 1, 'DevOps': 3, 'Cyber': 1, 'Python': 3}",Mid,110,82,103,117
+E25,Python|Cyber|DataEng|DevOps,"{'Python': 1, 'Cyber': 2, 'DataEng': 1, 'DevOps': 3}",Mid,97,95,86,102
+E26,ML|Cloud|Analytics|DevOps|SQL|Backend,"{'ML': 1, 'Cloud': 1, 'Analytics': 3, 'DevOps': 2, 'SQL': 2, 'Backend': 3}",Mid,96,95,97,90
+E27,Python|Frontend|Cloud|SQL|Backend,"{'Python': 2, 'Frontend': 2, 'Cloud': 1, 'SQL': 1, 'Backend': 1}",Mid,76,92,105,101
+E28,DataEng|Backend|DevOps|Analytics|Cyber,"{'DataEng': 2, 'Backend': 1, 'DevOps': 1, 'Analytics': 2, 'Cyber': 1}",Junior,42,117,96,82
+E29,DataEng|DevOps|SQL|Cloud|Cyber,"{'DataEng': 1, 'DevOps': 2, 'SQL': 1, 'Cloud': 2, 'Cyber': 1}",Junior,53,113,114,92
+E30,DataEng|Analytics|SQL|Backend|ML|Cyber,"{'DataEng': 2, 'Analytics': 2, 'SQL': 2, 'Backend': 2, 'ML': 2, 'Cyber': 1}",Junior,42,92,106,104
+E31,Analytics|Cyber|DevOps|Backend|Python|ML,"{'Analytics': 2, 'Cyber': 1, 'DevOps': 2, 'Backend': 3, 'Python': 3, 'ML': 3}",Mid,81,100,109,108
+E32,Frontend|ML|SQL|Backend|Cyber|DataEng,"{'Frontend': 2, 'ML': 1, 'SQL': 1, 'Backend': 2, 'Cyber': 1, 'DataEng': 1}",Junior,46,89,81,82
+E33,SQL|Frontend|DevOps|DataEng|Cyber|Analytics,"{'SQL': 2, 'Frontend': 2, 'DevOps': 2, 'DataEng': 1, 'Cyber': 1, 'Analytics': 1}",Junior,55,86,107,94
+E34,Backend|Frontend|Python|Cyber|SQL|Analytics,"{'Backend': 2, 'Frontend': 1, 'Python': 2, 'Cyber': 2, 'SQL': 2, 'Analytics': 2}",Junior,70,115,108,90
+E35,Cyber|Cloud|Analytics|DevOps|Frontend,"{'Cyber': 2, 'Cloud': 3, 'Analytics': 1, 'DevOps': 2, 'Frontend': 2}",Mid,100,84,98,95
+E36,SQL|ML|Backend|Analytics|Cloud|DevOps,"{'SQL': 1, 'ML': 1, 'Backend': 2, 'Analytics': 2, 'Cloud': 2, 'DevOps': 2}",Junior,50,106,83,93
+E37,Python|DevOps|Frontend|Analytics|ML|DataEng,"{'Python': 3, 'DevOps': 3, 'Frontend': 2, 'Analytics': 3, 'ML': 2, 'DataEng': 3}",Senior,134,107,111,81
+E38,DevOps|ML|Frontend|SQL|Cyber|DataEng,"{'DevOps': 1, 'ML': 2, 'Frontend': 1, 'SQL': 1, 'Cyber': 2, 'DataEng': 1}",Junior,61,109,91,83
+E39,Frontend|DataEng|Backend|DevOps,"{'Frontend': 2, 'DataEng': 2, 'Backend': 2, 'DevOps': 2}",Junior,50,85,110,81
+E40,Cloud|SQL|Python|DevOps|Frontend,"{'Cloud': 1, 'SQL': 1, 'Python': 1, 'DevOps': 3, 'Frontend': 1}",Mid,73,95,88,110
+E41,Frontend|Cyber|DataEng|SQL,"{'Frontend': 3, 'Cyber': 3, 'DataEng': 3, 'SQL': 3}",Mid,106,87,90,99
+E42,Analytics|DevOps|Backend|DataEng|SQL,"{'Analytics': 1, 'DevOps': 1, 'Backend': 1, 'DataEng': 2, 'SQL': 1}",Junior,40,116,82,102
+E43,Backend|DataEng|Python|DevOps,"{'Backend': 2, 'DataEng': 2, 'Python': 1, 'DevOps': 2}",Mid,93,103,120,109
+E44,Backend|Cyber|Frontend|Cloud,"{'Backend': 2, 'Cyber': 3, 'Frontend': 3, 'Cloud': 2}",Mid,97,100,95,85
+E45,Frontend|DevOps|DataEng|Python,"{'Frontend': 2, 'DevOps': 2, 'DataEng': 1, 'Python': 2}",Junior,54,93,102,96
+E46,Cyber|Backend|Python|Analytics|SQL|Frontend,"{'Cyber': 1, 'Backend': 2, 'Python': 2, 'Analytics': 1, 'SQL': 2, 'Frontend': 2}",Junior,68,108,81,85
+E47,Cloud|Cyber|DataEng|Analytics|Backend|Frontend,"{'Cloud': 2, 'Cyber': 2, 'DataEng': 2, 'Analytics': 2, 'Backend': 2, 'Frontend': 2}",Junior,52,99,96,94
+E48,SQL|Backend|ML|Analytics|DevOps,"{'SQL': 2, 'Backend': 2, 'ML': 2, 'Analytics': 1, 'DevOps': 1}",Junior,46,98,94,103
+E49,Backend|ML|Cyber|Python|DevOps|Frontend,"{'Backend': 2, 'ML': 1, 'Cyber': 2, 'Python': 1, 'DevOps': 1, 'Frontend': 2}",Junior,40,110,110,108
+E50,Cyber|Frontend|SQL|DevOps,"{'Cyber': 1, 'Frontend': 2, 'SQL': 2, 'DevOps': 1}",Junior,70,116,120,83
+E51,Cyber|SQL|Cloud|Python|Analytics|Frontend,"{'Cyber': 1, 'SQL': 2, 'Cloud': 2, 'Python': 2, 'Analytics': 2, 'Frontend': 2}",Junior,65,99,116,119
+E52,SQL|Cloud|Backend|ML|DataEng|Python,"{'SQL': 1, 'Cloud': 1, 'Backend': 1, 'ML': 1, 'DataEng': 1, 'Python': 1}",Junior,70,106,108,118
+E53,Cyber|Analytics|Frontend|Python,"{'Cyber': 3, 'Analytics': 1, 'Frontend': 2, 'Python': 3}",Mid,72,117,92,107
+E54,ML|Cyber|Analytics|Python|DevOps|SQL,"{'ML': 2, 'Cyber': 2, 'Analytics': 2, 'Python': 1, 'DevOps': 2, 'SQL': 2}",Junior,47,105,97,112
+E55,Analytics|Python|DevOps|DataEng,"{'Analytics': 2, 'Python': 3, 'DevOps': 2, 'DataEng': 1}",Mid,98,85,94,116
+E56,Cyber|Python|ML|Cloud|Analytics|DevOps,"{'Cyber': 2, 'Python': 1, 'ML': 3, 'Cloud': 2, 'Analytics': 3, 'DevOps': 2}",Mid,71,85,110,102
+E57,SQL|ML|DataEng|Cloud|Frontend|DevOps,"{'SQL': 2, 'ML': 2, 'DataEng': 1, 'Cloud': 2, 'Frontend': 1, 'DevOps': 2}",Junior,50,96,100,87
+E58,Python|Backend|Frontend|Cloud|Analytics|SQL,"{'Python': 3, 'Backend': 3, 'Frontend': 3, 'Cloud': 2, 'Analytics': 2, 'SQL': 3}",Senior,135,115,88,98
+E59,SQL|Python|Cloud|DataEng|Analytics,"{'SQL': 2, 'Python': 1, 'Cloud': 2, 'DataEng': 1, 'Analytics': 1}",Junior,62,87,109,87
+E60,Cyber|Backend|Analytics|Cloud|DevOps,"{'Cyber': 2, 'Backend': 1, 'Analytics': 2, 'Cloud': 3, 'DevOps': 1}",Mid,79,104,92,118
+E61,Cyber|DevOps|DataEng|Backend,"{'Cyber': 3, 'DevOps': 2, 'DataEng': 1, 'Backend': 2}",Mid,78,99,117,117
+E62,Frontend|Backend|Analytics|ML,"{'Frontend': 3, 'Backend': 3, 'Analytics': 3, 'ML': 3}",Senior,141,92,95,116
+E63,Python|DataEng|Frontend|Backend|Cloud,"{'Python': 2, 'DataEng': 1, 'Frontend': 2, 'Backend': 1, 'Cloud': 1}",Junior,67,112,117,101
+E64,SQL|Backend|Frontend|Python|DataEng,"{'SQL': 2, 'Backend': 3, 'Frontend': 2, 'Python': 2, 'DataEng': 3}",Senior,165,96,101,119
+E65,Backend|DevOps|DataEng|Frontend|Analytics,"{'Backend': 2, 'DevOps': 3, 'DataEng': 1, 'Frontend': 3, 'Analytics': 1}",Mid,75,95,120,98
+E66,DevOps|SQL|Backend|Cloud,"{'DevOps': 2, 'SQL': 3, 'Backend': 2, 'Cloud': 2}",Senior,157,100,83,98
+E67,Cloud|Backend|DevOps|Cyber,"{'Cloud': 1, 'Backend': 1, 'DevOps': 1, 'Cyber': 1}",Junior,53,119,104,119
+E68,ML|Cloud|Frontend|DataEng|Analytics|Backend,"{'ML': 2, 'Cloud': 3, 'Frontend': 1, 'DataEng': 2, 'Analytics': 2, 'Backend': 3}",Mid,101,114,90,84
+E69,Cyber|DevOps|Analytics|Cloud|ML|SQL,"{'Cyber': 2, 'DevOps': 2, 'Analytics': 1, 'Cloud': 1, 'ML': 2, 'SQL': 2}",Junior,51,116,98,98
+E70,DevOps|Cyber|Python|Backend|DataEng|Frontend,"{'DevOps': 2, 'Cyber': 2, 'Python': 1, 'Backend': 2, 'DataEng': 1, 'Frontend': 1}",Junior,66,119,96,88
+E71,Python|Cyber|Frontend|Analytics|Backend|ML,"{'Python': 3, 'Cyber': 1, 'Frontend': 1, 'Analytics': 2, 'Backend': 2, 'ML': 3}",Mid,110,106,91,92
+E72,Backend|Analytics|Cyber|DevOps|SQL,"{'Backend': 2, 'Analytics': 2, 'Cyber': 2, 'DevOps': 2, 'SQL': 1}",Junior,57,109,84,89
+E73,DevOps|Backend|DataEng|Python|Cloud|Analytics,"{'DevOps': 2, 'Backend': 3, 'DataEng': 1, 'Python': 2, 'Cloud': 2, 'Analytics': 3}",Mid,84,96,117,104
+E74,SQL|Cloud|Frontend|Python|Cyber,"{'SQL': 3, 'Cloud': 2, 'Frontend': 2, 'Python': 3, 'Cyber': 3}",Senior,170,106,87,88
+E75,Frontend|SQL|Backend|Analytics|Cyber,"{'Frontend': 1, 'SQL': 2, 'Backend': 2, 'Analytics': 2, 'Cyber': 2}",Junior,41,117,89,106
+E76,DevOps|Cyber|Python|DataEng|ML|SQL,"{'DevOps': 2, 'Cyber': 2, 'Python': 1, 'DataEng': 2, 'ML': 1, 'SQL': 3}",Mid,101,103,114,102
+E77,SQL|Frontend|Analytics|DataEng,"{'SQL': 1, 'Frontend': 1, 'Analytics': 1, 'DataEng': 2}",Junior,48,95,88,116
+E78,Cloud|Analytics|Backend|ML|SQL|Cyber,"{'Cloud': 1, 'Analytics': 2, 'Backend': 1, 'ML': 1, 'SQL': 2, 'Cyber': 1}",Junior,66,87,81,88
+E79,Analytics|DataEng|Python|SQL,"{'Analytics': 2, 'DataEng': 1, 'Python': 1, 'SQL': 2}",Junior,65,113,87,84
+E80,Analytics|SQL|Frontend|Cyber|Backend|DevOps,"{'Analytics': 1, 'SQL': 3, 'Frontend': 3, 'Cyber': 3, 'Backend': 2, 'DevOps': 2}",Mid,93,81,83,110
+E81,SQL|Frontend|Backend|Python|DevOps|ML,"{'SQL': 2, 'Frontend': 2, 'Backend': 2, 'Python': 3, 'DevOps': 3, 'ML': 3}",Senior,137,118,113,98
+E82,SQL|Analytics|Cloud|Frontend|DevOps,"{'SQL': 1, 'Analytics': 2, 'Cloud': 2, 'Frontend': 2, 'DevOps': 2}",Mid,108,106,86,100
+E83,DataEng|ML|Frontend|Python|DevOps,"{'DataEng': 1, 'ML': 1, 'Frontend': 2, 'Python': 1, 'DevOps': 2}",Junior,61,88,115,83
+E84,DataEng|SQL|DevOps|ML|Analytics|Cloud,"{'DataEng': 3, 'SQL': 1, 'DevOps': 2, 'ML': 3, 'Analytics': 2, 'Cloud': 2}",Mid,105,86,116,112
+E85,Cloud|SQL|DataEng|DevOps|Cyber,"{'Cloud': 2, 'SQL': 1, 'DataEng': 2, 'DevOps': 1, 'Cyber': 2}",Junior,61,115,119,119
+E86,Analytics|Cyber|Python|SQL,"{'Analytics': 2, 'Cyber': 3, 'Python': 2, 'SQL': 2}",Mid,105,102,80,91
+E87,DevOps|SQL|ML|DataEng|Analytics|Python,"{'DevOps': 2, 'SQL': 2, 'ML': 3, 'DataEng': 3, 'Analytics': 3, 'Python': 3}",Senior,146,90,103,99
+E88,SQL|Python|ML|Analytics|Cyber|Backend,"{'SQL': 3, 'Python': 1, 'ML': 2, 'Analytics': 2, 'Cyber': 3, 'Backend': 2}",Mid,106,111,118,108
+E89,SQL|DataEng|DevOps|Python|ML|Cyber,"{'SQL': 2, 'DataEng': 2, 'DevOps': 1, 'Python': 1, 'ML': 2, 'Cyber': 1}",Junior,46,80,93,99
+E90,Cyber|Analytics|DataEng|Python,"{'Cyber': 2, 'Analytics': 3, 'DataEng': 3, 'Python': 2}",Senior,159,88,104,114
+E91,DataEng|SQL|DevOps|Frontend|Analytics|Python,"{'DataEng': 2, 'SQL': 1, 'DevOps': 2, 'Frontend': 1, 'Analytics': 2, 'Python': 3}",Mid,102,107,116,105
+E92,SQL|DevOps|Python|ML|Analytics,"{'SQL': 3, 'DevOps': 2, 'Python': 3, 'ML': 2, 'Analytics': 1}",Mid,96,107,86,95
+E93,SQL|DevOps|Cyber|DataEng|ML|Analytics,"{'SQL': 2, 'DevOps': 1, 'Cyber': 1, 'DataEng': 1, 'ML': 1, 'Analytics': 2}",Junior,52,102,89,95
+E94,ML|Analytics|SQL|Frontend,"{'ML': 2, 'Analytics': 2, 'SQL': 2, 'Frontend': 2}",Junior,48,120,100,89
+E95,Cyber|Analytics|Python|ML|Backend,"{'Cyber': 1, 'Analytics': 2, 'Python': 2, 'ML': 2, 'Backend': 1}",Junior,55,83,103,98
+E96,Analytics|Backend|DevOps|Cloud,"{'Analytics': 1, 'Backend': 2, 'DevOps': 1, 'Cloud': 2}",Junior,67,118,110,112
+E97,SQL|DataEng|Analytics|Cyber|Backend,"{'SQL': 1, 'DataEng': 1, 'Analytics': 1, 'Cyber': 2, 'Backend': 2}",Junior,41,113,113,119
+E98,DevOps|Analytics|DataEng|Frontend|Cyber,"{'DevOps': 1, 'Analytics': 2, 'DataEng': 1, 'Frontend': 2, 'Cyber': 1}",Junior,51,115,104,98
+E99,Analytics|ML|DataEng|Python|Cyber|SQL,"{'Analytics': 2, 'ML': 2, 'DataEng': 2, 'Python': 1, 'Cyber': 1, 'SQL': 2}",Junior,67,115,104,101
+E100,Backend|SQL|DevOps|Cyber|ML|Python,"{'Backend': 3, 'SQL': 3, 'DevOps': 2, 'Cyber': 2, 'ML': 3, 'Python': 3}",Senior,152,92,94,88
+E101,Backend|Analytics|Python|DataEng,"{'Backend': 2, 'Analytics': 1, 'Python': 2, 'DataEng': 1}",Junior,49,90,91,119
+E102,Frontend|Python|DevOps|ML|DataEng|SQL,"{'Frontend': 3, 'Python': 3, 'DevOps': 3, 'ML': 2, 'DataEng': 2, 'SQL': 3}",Senior,120,110,92,103
+E103,Frontend|Cyber|DevOps|Backend|Analytics,"{'Frontend': 2, 'Cyber': 1, 'DevOps': 1, 'Backend': 3, 'Analytics': 1}",Mid,106,96,83,110
+E104,Backend|SQL|Cyber|Python,"{'Backend': 2, 'SQL': 3, 'Cyber': 3, 'Python': 2}",Senior,145,107,85,94
+E105,Python|DevOps|Analytics|Cloud|Cyber,"{'Python': 3, 'DevOps': 2, 'Analytics': 3, 'Cloud': 2, 'Cyber': 3}",Senior,166,94,81,100
+E106,DataEng|ML|Backend|Python|Frontend|Cloud,"{'DataEng': 2, 'ML': 3, 'Backend': 3, 'Python': 2, 'Frontend': 2, 'Cloud': 2}",Senior,163,96,93,89
+E107,DevOps|SQL|Cyber|Backend|ML|Python,"{'DevOps': 1, 'SQL': 1, 'Cyber': 2, 'Backend': 3, 'ML': 3, 'Python': 2}",Mid,108,84,87,111
+E108,Backend|Cloud|ML|Frontend|Analytics|Python,"{'Backend': 3, 'Cloud': 2, 'ML': 1, 'Frontend': 3, 'Analytics': 2, 'Python': 1}",Mid,71,85,113,103
+E109,Backend|Analytics|Python|Cloud|DevOps|Frontend,"{'Backend': 2, 'Analytics': 2, 'Python': 2, 'Cloud': 1, 'DevOps': 2, 'Frontend': 1}",Junior,56,102,95,120
+E110,DataEng|ML|Python|Backend|Cyber|DevOps,"{'DataEng': 1, 'ML': 2, 'Python': 2, 'Backend': 1, 'Cyber': 1, 'DevOps': 1}",Junior,58,109,82,98
+E111,Python|DataEng|Cyber|Frontend,"{'Python': 2, 'DataEng': 2, 'Cyber': 2, 'Frontend': 1}",Junior,65,92,98,102
+E112,DataEng|Cyber|SQL|DevOps|ML|Cloud,"{'DataEng': 3, 'Cyber': 3, 'SQL': 3, 'DevOps': 3, 'ML': 2, 'Cloud': 3}",Senior,113,111,103,113
+E113,DevOps|SQL|Analytics|Cyber|Backend|Frontend,"{'DevOps': 2, 'SQL': 2, 'Analytics': 1, 'Cyber': 1, 'Backend': 2, 'Frontend': 2}",Junior,42,99,108,118
+E114,Frontend|DataEng|Analytics|Python|Backend|ML,"{'Frontend': 3, 'DataEng': 2, 'Analytics': 2, 'Python': 3, 'Backend': 1, 'ML': 1}",Mid,80,120,105,103
+E115,ML|Frontend|Python|SQL,"{'ML': 1, 'Frontend': 1, 'Python': 3, 'SQL': 2}",Mid,80,103,104,116
+E116,Frontend|DataEng|Backend|Cloud|Python|Cyber,"{'Frontend': 1, 'DataEng': 2, 'Backend': 2, 'Cloud': 2, 'Python': 2, 'Cyber': 1}",Junior,44,87,81,91
+E117,SQL|Cyber|Backend|DataEng|Cloud|Analytics,"{'SQL': 3, 'Cyber': 2, 'Backend': 3, 'DataEng': 2, 'Cloud': 1, 'Analytics': 1}",Mid,94,88,84,108
+E118,SQL|DataEng|Backend|Frontend|Python,"{'SQL': 2, 'DataEng': 2, 'Backend': 1, 'Frontend': 1, 'Python': 2}",Junior,62,112,94,87
+E119,Cloud|Frontend|Python|ML,"{'Cloud': 3, 'Frontend': 3, 'Python': 2, 'ML': 2}",Senior,160,84,99,105
+E120,Backend|DevOps|Analytics|Frontend|Cyber,"{'Backend': 2, 'DevOps': 2, 'Analytics': 3, 'Frontend': 2, 'Cyber': 3}",Senior,156,109,113,102
+E121,Analytics|ML|Backend|Cloud|Cyber|Python,"{'Analytics': 1, 'ML': 1, 'Backend': 2, 'Cloud': 1, 'Cyber': 1, 'Python': 2}",Junior,66,94,102,113
+E122,Cyber|Cloud|Analytics|SQL,"{'Cyber': 3, 'Cloud': 2, 'Analytics': 2, 'SQL': 2}",Senior,164,90,119,118
+E123,Python|Analytics|SQL|Backend|DataEng|Cyber,"{'Python': 2, 'Analytics': 1, 'SQL': 2, 'Backend': 1, 'DataEng': 2, 'Cyber': 2}",Junior,69,99,110,95
+E124,Cyber|Frontend|SQL|DataEng|Python,"{'Cyber': 2, 'Frontend': 3, 'SQL': 3, 'DataEng': 3, 'Python': 3}",Senior,153,93,101,118
+E125,DataEng|Analytics|DevOps|SQL|ML|Cyber,"{'DataEng': 1, 'Analytics': 2, 'DevOps': 1, 'SQL': 2, 'ML': 1, 'Cyber': 2}",Junior,67,108,95,89
+E126,Analytics|DevOps|Cloud|Backend|SQL,"{'Analytics': 2, 'DevOps': 2, 'Cloud': 1, 'Backend': 1, 'SQL': 2}",Junior,49,112,109,111
+E127,SQL|DevOps|Frontend|Analytics,"{'SQL': 2, 'DevOps': 3, 'Frontend': 2, 'Analytics': 2}",Senior,141,98,111,118
+E128,Frontend|Cyber|Python|DevOps|Analytics|Cloud,"{'Frontend': 2, 'Cyber': 3, 'Python': 3, 'DevOps': 3, 'Analytics': 3, 'Cloud': 2}",Senior,151,105,83,116
+E129,Cyber|SQL|DevOps|Analytics|Cloud|Frontend,"{'Cyber': 2, 'SQL': 3, 'DevOps': 3, 'Analytics': 3, 'Cloud': 1, 'Frontend': 1}",Mid,93,86,105,103
+E130,DataEng|ML|Cloud|Cyber|DevOps|Frontend,"{'DataEng': 3, 'ML': 1, 'Cloud': 1, 'Cyber': 1, 'DevOps': 1, 'Frontend': 3}",Mid,91,101,110,113
+E131,ML|DataEng|Backend|SQL|Cloud|Cyber,"{'ML': 3, 'DataEng': 2, 'Backend': 3, 'SQL': 2, 'Cloud': 3, 'Cyber': 3}",Mid,108,114,111,116
+E132,DataEng|Analytics|SQL|Cloud,"{'DataEng': 2, 'Analytics': 1, 'SQL': 2, 'Cloud': 2}",Junior,66,117,116,94
+E133,ML|Backend|DevOps|SQL|DataEng,"{'ML': 1, 'Backend': 1, 'DevOps': 3, 'SQL': 3, 'DataEng': 1}",Mid,107,92,81,108
+E134,Cloud|DevOps|Frontend|Backend|DataEng,"{'Cloud': 1, 'DevOps': 1, 'Frontend': 1, 'Backend': 2, 'DataEng': 2}",Junior,44,113,104,100
+E135,DataEng|Backend|Analytics|Frontend|DevOps|ML,"{'DataEng': 3, 'Backend': 2, 'Analytics': 2, 'Frontend': 3, 'DevOps': 3, 'ML': 2}",Senior,139,99,98,93
+E136,Frontend|DataEng|Cyber|ML|Python,"{'Frontend': 3, 'DataEng': 3, 'Cyber': 3, 'ML': 2, 'Python': 2}",Mid,101,102,89,98
+E137,SQL|DataEng|Frontend|Backend|ML|Cloud,"{'SQL': 1, 'DataEng': 1, 'Frontend': 2, 'Backend': 2, 'ML': 1, 'Cloud': 1}",Junior,70,119,117,95
+E138,Cloud|Analytics|Python|Frontend|Backend|ML,"{'Cloud': 2, 'Analytics': 1, 'Python': 1, 'Frontend': 1, 'Backend': 1, 'ML': 2}",Junior,61,110,110,92
+E139,Cyber|Python|SQL|DataEng|Analytics,"{'Cyber': 1, 'Python': 3, 'SQL': 3, 'DataEng': 3, 'Analytics': 1}",Mid,88,91,106,91
+E140,Frontend|ML|Cyber|Python|DevOps,"{'Frontend': 3, 'ML': 2, 'Cyber': 3, 'Python': 3, 'DevOps': 3}",Senior,112,114,113,111
+E141,Frontend|Cyber|Cloud|DevOps|Python|ML,"{'Frontend': 2, 'Cyber': 3, 'Cloud': 3, 'DevOps': 2, 'Python': 2, 'ML': 3}",Senior,118,98,116,92
+E142,DevOps|Analytics|DataEng|Python|Cloud|Backend,"{'DevOps': 1, 'Analytics': 1, 'DataEng': 2, 'Python': 2, 'Cloud': 1, 'Backend': 1}",Junior,67,96,104,95
+E143,Cyber|Python|Analytics|DataEng|ML,"{'Cyber': 1, 'Python': 1, 'Analytics': 1, 'DataEng': 2, 'ML': 2}",Junior,48,90,105,112
+E144,Cyber|SQL|Analytics|ML|Frontend|Backend,"{'Cyber': 2, 'SQL': 2, 'Analytics': 3, 'ML': 2, 'Frontend': 3, 'Backend': 3}",Senior,166,106,115,110
+E145,Analytics|SQL|Frontend|Cyber,"{'Analytics': 3, 'SQL': 2, 'Frontend': 1, 'Cyber': 3}",Mid,83,87,83,115
+E146,Backend|ML|Analytics|Frontend|Cyber|Cloud,"{'Backend': 2, 'ML': 2, 'Analytics': 3, 'Frontend': 2, 'Cyber': 3, 'Cloud': 2}",Senior,122,109,88,112
+E147,Backend|Frontend|Cyber|DataEng,"{'Backend': 1, 'Frontend': 2, 'Cyber': 2, 'DataEng': 1}",Junior,58,93,117,84
+E148,SQL|Backend|Python|Frontend|Cloud|DevOps,"{'SQL': 2, 'Backend': 2, 'Python': 1, 'Frontend': 1, 'Cloud': 2, 'DevOps': 2}",Junior,51,104,108,104
+E149,Backend|ML|DataEng|Python|SQL|Cyber,"{'Backend': 2, 'ML': 1, 'DataEng': 1, 'Python': 1, 'SQL': 1, 'Cyber': 2}",Junior,61,109,114,107
+E150,Frontend|DataEng|ML|Analytics,"{'Frontend': 1, 'DataEng': 3, 'ML': 1, 'Analytics': 1}",Mid,84,106,119,81
